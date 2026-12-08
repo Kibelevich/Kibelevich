@@ -54,16 +54,6 @@ Developed a client management system for cybersecurity consultants.
 
 ---
 
-## 🏗️ Technical Leadership & Infrastructure
-
-- **System Architecture:** Designing client-server architecture and defining technical standards.
-- **Cloud & DevOps:** Working with GCP and AWS, maintaining cloud environments, CI/CD pipelines, and production deployments.
-- **Team Leadership:** Leading development teams, planning sprints, assigning tasks, conducting code reviews, and mentoring junior developers.
-- **Development Infrastructure:** Improving development workflows, automation, and engineering productivity.
-- **AI Integration:** Building AI-assisted development tools and working with Claude Code and Vertex AI.
-
----
-
 ## 💻 Technical Skills
 
 **Backend**  
@@ -97,26 +87,30 @@ Graduated with an average of 93.
 Intensive industry-oriented bootcamp covering TypeScript, Next.js, unit testing, machine learning, and cybersecurity.
 
 **Management Internship – Final Project**  
-Led a team of 8 developers in building an interactive job-search platform using Next.js, TypeScript, and MongoDB, with an emphasis on collaboration and Git-based version control.
+Led the backend team as part of an 8-developer team building an interactive job-search platform using Next.js, TypeScript, and MongoDB, with an emphasis on collaboration and Git-based version control.
 
 ---
 
 ## 🚀 Selected Projects
 
-### [GetTaxi](https://github.com/Kibelevich/getTaxi)
-A full-stack transportation platform featuring real-time communication, authentication, location services, and map integration.  
-*React · Node.js · Express · MySQL · Socket.IO*
-
 ### [Copilot Chat Dev-Only Opener](https://github.com/Kibelevich/dev-only-copilot-opener)
 A VS Code extension that streamlines AI-assisted development through consistent, context-aware prompts.  
 *TypeScript · VS Code API*
+
+### [JobBoard](https://github.com/leasalikov/JobBoard)
+An interactive job-search platform connecting job seekers and employers. Led the backend team as part of the bootcamp capstone project.  
+*Next.js · TypeScript · MongoDB*
+
+### [GetTaxi](https://github.com/Kibelevich/getTaxi)
+A full-stack transportation platform featuring real-time communication, authentication, location services, and map integration.  
+*React · Node.js · Express · MySQL · Socket.IO*
 
 ### [Task & Engineer Management System](https://github.com/Kibelevich/dotNet5784_5523_9161)
 A desktop application demonstrating layered architecture, separation of concerns, and interchangeable data-access implementations.  
 *C# · .NET · WPF · XML*
 
 ### [Exchange Rates Web](https://github.com/Kibelevich/Exchange-Rates-Web)
-A web application for working with exchange rates.
+A full-stack currency exchange rates application with a React client and ASP.NET Core backend, integrating an external API.
 
 ---
 

@@ -1,4 +1,4 @@
-# Hi, I'm Malka Kibelvich 👋
+# Hi, I'm Malka Kibelevich 👋
 
 ### Full Stack Developer | Technical Lead | Cloud & Infrastructure
 
